@@ -4,7 +4,11 @@ Application d'apprentissage du kirundi, la langue nationale du Burundi.
 Sept leçons avec dialogues, une référence grammaticale, un lexique consultable,
 des quiz et un suivi de progression par compte utilisateur.
 
-**Stack** : Next.js 15 (App Router, TypeScript) · Supabase (Auth + Postgres) · Tailwind CSS · déploiement Vercel.
+**Stack** : Next.js 15.5.22 (App Router, TypeScript) · Supabase (Auth + Postgres) · Tailwind CSS · déploiement Vercel.
+
+> ⚠️ Ne pas rétrograder Next.js en dessous de **15.5.7**. Les versions
+> antérieures sont vulnérables à CVE-2025-66478 (RCE via le protocole RSC), et
+> Vercel refuse automatiquement de déployer une application qui les embarque.
 
 ---
 
