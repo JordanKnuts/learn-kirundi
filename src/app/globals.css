@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0f2620;
+  color: #ede4d0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Bandeau tressé : motif chevron inspiré des paniers agaseke. */
+.weave {
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(237, 228, 208, 0.09) 0px,
+    rgba(237, 228, 208, 0.09) 2px,
+    transparent 2px,
+    transparent 9px
+  );
+}
+
+.eyebrow {
+  font-family: var(--font-mark), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8fa79c;
+}
+
+.card {
+  background-color: #17352d;
+  border: 1px solid #2a5749;
+  border-radius: 14px;
+}
+
+.rise {
+  animation: rise 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+*:focus-visible {
+  outline: 2px solid #d9a441;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
