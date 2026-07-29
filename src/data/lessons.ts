@@ -41,7 +41,9 @@ export const lessons: Lesson[] = [
       "Le mot amahoro signifie « la paix ». C'est la salutation la plus courante du Burundi, du matin au soir.",
     phrases: [
       { ki: "Amahoro", fr: "Bonjour / Salut", ph: "a-ma-ho-ro", note: "Littéralement : la paix." },
-      { ki: "Bwakeye", fr: "Bonjour", ph: "bwa-ké-yé", note: "Le matin, à l'aube." },
+      { ki: "Bwakeye", fr: "Bonjour", ph: "bwa-ké-yé", note: "Le matin. On répond : Bwakeye neza." },
+      { ki: "Bwakeye neza", fr: "Bonjour (en réponse)", ph: "bwa-ké-yé né-za" },
+      { ki: "Mwaramutse", fr: "Bonjour", ph: "mwa-ra-mout-sé", note: "Salutation matinale respectueuse." },
       { ki: "Mwiriwe", fr: "Bonjour / Bonsoir", ph: "mwi-ri-wé", note: "L'après-midi et le soir." },
       { ki: "Amakuru?", fr: "Comment vas-tu ?", ph: "a-ma-kou-rou", note: "Littéralement : quelles nouvelles ?" },
       { ki: "Ni meza", fr: "Ça va bien", ph: "ni mé-za", note: "Littéralement : c'est bon." },
@@ -51,8 +53,9 @@ export const lessons: Lesson[] = [
       { ki: "Ego", fr: "Oui", ph: "é-go" },
       { ki: "Oya", fr: "Non", ph: "o-ya" },
       { ki: "Umunsi mwiza", fr: "Bonne journée", ph: "ou-moun-si mwi-za" },
-      { ki: "Genda neza", fr: "Au revoir", ph: "guèn-da né-za", note: "À celui qui part : « va bien »." },
-      { ki: "Sigara neza", fr: "Au revoir", ph: "si-ga-ra né-za", note: "À celui qui reste : « reste bien »." },
+      { ki: "Genda amahoro", fr: "Au revoir", ph: "guèn-da a-ma-ho-ro", note: "À celui qui part : « va en paix »." },
+      { ki: "Sigara amahoro", fr: "Au revoir", ph: "si-ga-ra a-ma-ho-ro", note: "À celui qui reste : « reste en paix »." },
+      { ki: "Turabonana hanyuma", fr: "À tout à l'heure", ph: "tou-ra-bo-na-na ha-gnou-ma" },
     ],
     dialogue: [
       { who: "A", name: "Aline", ki: "Amahoro! Amakuru?", fr: "Bonjour ! Comment vas-tu ?" },
@@ -62,7 +65,8 @@ export const lessons: Lesson[] = [
     ],
     tips: [
       "Le préfixe mu- marque le pluriel, et sert donc aussi de vouvoiement : urakoze devient murakoze.",
-      "On ne se quitte pas avec le même mot des deux côtés : celui qui part entend genda neza, celui qui reste sigara neza.",
+      "On ne se quitte pas avec le même mot des deux côtés : celui qui part entend genda amahoro, celui qui reste sigara amahoro. La variante avec neza (« bien ») s'entend tout autant.",
+      "Bwakeye appelle une réponse fixe : Bwakeye neza. Beaucoup de salutations kirundi fonctionnent ainsi par paires.",
     ],
     culture:
       "Amahoro — la paix — sert de salutation quotidienne dans un pays qui a traversé une longue guerre civile. Le mot est aussi le nom du grand stade de Bujumbura.",
@@ -116,6 +120,9 @@ export const lessons: Lesson[] = [
       { ki: "Ukomoka he?", fr: "D'où viens-tu ?", ph: "ou-ko-mo-ka hé" },
       { ki: "Nkomoka mu Burundi", fr: "Je viens du Burundi", ph: "nko-mo-ka mou Bou-roun-di" },
       { ki: "Nkomoka mu Bubiligi", fr: "Je viens de Belgique", ph: "nko-mo-ka mou Bou-bi-li-gui" },
+      { ki: "Nturuka i Bujumbura", fr: "Je viens de Bujumbura", ph: "ntou-rou-ka i Bou-joum-bou-ra", note: "Pour une ville, on emploie i- et souvent le verbe -turuka." },
+      { ki: "Uturutse he?", fr: "D'où viens-tu ?", ph: "ou-tou-rout-sé hé" },
+      { ki: "Nanje ndi Jean", fr: "Et moi je suis Jean", ph: "nan-jé ndi Jean" },
       { ki: "Ntuye i Bujumbura", fr: "J'habite à Bujumbura", ph: "ntou-yé i Bou-joum-bou-ra" },
       { ki: "Ndanezerewe", fr: "Je suis content(e)", ph: "nda-né-zé-ré-wé", note: "S'emploie pour dire « enchanté »." },
       { ki: "Uravuga igifaransa?", fr: "Parles-tu français ?", ph: "ou-ra-vou-ga i-gui-fa-ran-sa" },
@@ -195,13 +202,17 @@ export const lessons: Lesson[] = [
       { ki: "cumi na rimwe", fr: "onze (11)", ph: "tchou-mi na ri-mwé", note: "Littéralement : dix et un." },
       { ki: "cumi na kabiri", fr: "douze (12)", ph: "tchou-mi na ka-bi-ri" },
       { ki: "cumi na gatanu", fr: "quinze (15)", ph: "tchou-mi na ga-ta-nou" },
+      { ki: "abana batatu", fr: "trois enfants", ph: "a-ba-na ba-ta-tou", note: "Le numéral prend le préfixe de la classe du nom." },
+      { ki: "ibitabo bitatu", fr: "trois livres", ph: "i-bi-ta-bo bi-ta-tou" },
+      { ki: "imyaka itatu", fr: "trois ans", ph: "i-mya-ka i-ta-tou" },
       { ki: "mirongo ibiri", fr: "vingt (20)", ph: "mi-ron-go i-bi-ri", note: "Littéralement : deux dizaines." },
       { ki: "Ni angahe?", fr: "C'est combien ?", ph: "ni an-ga-hé" },
       { ki: "Ufise imyaka ingahe?", fr: "Quel âge as-tu ?", ph: "ou-fi-sé i-mya-ka in-ga-hé" },
     ],
     tips: [
       "De 11 à 19, la règle ne change jamais : cumi na + le chiffre des unités.",
-      "Le suffixe -ngahe pose toutes les questions de quantité : ni angahe (combien ça coûte), imyaka ingahe (combien d'années).",
+      "Attention : rimwe, kabiri, gatatu… est la série qu'on récite pour compter à voix haute. Dès qu'on compte des choses, le numéral change de préfixe et s'accorde avec la classe du nom : abana batatu, ibitabo bitatu, imyaka itatu.",
+      "Le suffixe -ngahe pose toutes les questions de quantité : ni angahe (combien ça coûte), imyaka ingahe (combien d'années), abana bangahe (combien d'enfants).",
     ],
     quiz: [
       {
@@ -237,6 +248,12 @@ export const lessons: Lesson[] = [
         options: ["6", "7", "8", "9"],
         answer: 2,
       },
+      {
+        prompt: "Comment dit-on « trois enfants » ?",
+        options: ["abana gatatu", "abana batatu", "gatatu abana", "abana itatu"],
+        answer: 1,
+        explain: "Le numéral s'accorde : classe aba- pour les personnes, donc batatu.",
+      },
     ],
   },
   {
@@ -259,7 +276,13 @@ export const lessons: Lesson[] = [
       { ki: "umugore", fr: "la femme, l'épouse", ph: "ou-mou-go-ré" },
       { ki: "umugabo", fr: "l'homme, le mari", ph: "ou-mou-ga-bo" },
       { ki: "sogokuru", fr: "le grand-père", ph: "so-go-kou-rou" },
-      { ki: "inakuru", fr: "la grand-mère", ph: "i-na-kou-rou" },
+      { ki: "nyogokuru", fr: "la grand-mère", ph: "gno-go-kou-rou" },
+      { ki: "marume", fr: "l'oncle maternel", ph: "ma-rou-mé" },
+      { ki: "senge", fr: "la tante paternelle", ph: "sèn-gué" },
+      { ki: "umuvyara", fr: "le cousin, la cousine", ph: "ou-mou-vya-ra" },
+      { ki: "mukuru wanje", fr: "mon aîné(e)", ph: "mou-kou-rou wan-jé" },
+      { ki: "murumuna wanje", fr: "mon cadet, ma cadette", ph: "mou-rou-mou-na wan-jé" },
+      { ki: "incuti", fr: "les proches, la parenté", ph: "in-tchou-ti" },
       { ki: "Ufise abana bangahe?", fr: "Combien d'enfants as-tu ?", ph: "ou-fi-sé a-ba-na ban-ga-hé" },
     ],
     dialogue: [
@@ -275,10 +298,11 @@ export const lessons: Lesson[] = [
     ],
     tips: [
       "Umuvukanyi ne précise pas le sexe : c'est « frère ou sœur », et le contexte tranche.",
+      "Le kirundi hiérarchise ce que le français laisse flou : on ne dit pas « mon frère » mais mukuru wanje (mon aîné) ou murumuna wanje (mon cadet). L'âge relatif est obligatoire.",
       "Le nombre s'accorde avec la classe du nom compté : abana batatu, trois enfants — et non abana gatatu.",
     ],
     culture:
-      "Umuryango désigne à la fois la famille et, à l'origine, la porte de l'enclos familial. Au Burundi, la famille élargie reste l'unité sociale de référence.",
+      "Umuryango désigne à la fois la famille et, à l'origine, la porte de l'enclos familial. Au Burundi, la famille élargie reste l'unité sociale de référence : le frère du père s'appelle data wacu, « notre père », et ses enfants sont des frères et sœurs, pas des cousins.",
     quiz: [
       {
         prompt: "Quel est le pluriel de « umwana » ?",
@@ -519,6 +543,80 @@ export const lessons: Lesson[] = [
         prompt: "« ijuru » désigne :",
         options: ["la terre", "le ciel", "la nuit", "la pluie"],
         answer: 1,
+      },
+    ],
+  },
+  {
+    slug: "iminsi",
+    kiTitle: "Iminsi y'indwi",
+    title: "Les jours de la semaine",
+    summary:
+      "Les jours ne portent pas de nom propre : ce sont des numéros d'ordre. Lundi est « le premier », mardi « le deuxième », et ainsi de suite jusqu'à dimanche.",
+    phrases: [
+      { ki: "ku wa mbere", fr: "lundi", ph: "kou wa mbé-ré", note: "Littéralement : le premier." },
+      { ki: "ku wa kabiri", fr: "mardi", ph: "kou wa ka-bi-ri", note: "Le deuxième." },
+      { ki: "ku wa gatatu", fr: "mercredi", ph: "kou wa ga-ta-tou" },
+      { ki: "ku wa kane", fr: "jeudi", ph: "kou wa ka-né" },
+      { ki: "ku wa gatanu", fr: "vendredi", ph: "kou wa ga-ta-nou" },
+      { ki: "ku wa gatandatu", fr: "samedi", ph: "kou wa ga-tan-da-tou", note: "Le sixième." },
+      { ki: "ku wa mungu", fr: "dimanche", ph: "kou wa moun-gou", note: "Le jour de Dieu : il rompt la série des numéros." },
+      { ki: "umunsi", fr: "le jour", ph: "ou-moun-si" },
+      { ki: "Uzogaruka ryari?", fr: "Quand reviendras-tu ?", ph: "ou-zo-ga-rou-ka rya-ri" },
+      { ki: "Nzogaruka ku wa kabiri", fr: "Je reviendrai mardi", ph: "nzo-ga-rou-ka kou wa ka-bi-ri" },
+      { ki: "Ejo hazoza", fr: "Demain", ph: "é-jo ha-zo-za", note: "Littéralement : le jour qui vient." },
+      { ki: "Ejo hashize", fr: "Hier", ph: "é-jo ha-chi-zé", note: "Littéralement : le jour passé." },
+    ],
+    dialogue: [
+      { who: "A", name: "Léonie", ki: "Uzogaruka ryari?", fr: "Quand reviendras-tu ?" },
+      { who: "B", name: "Émile", ki: "Nzogaruka ku wa gatanu.", fr: "Je reviendrai vendredi." },
+      { who: "A", name: "Léonie", ki: "Ku wa gatanu? Ndi ku kazi.", fr: "Vendredi ? Je suis au travail." },
+      { who: "B", name: "Émile", ki: "None ku wa gatandatu. Turabonana!", fr: "Alors samedi. À bientôt !" },
+    ],
+    tips: [
+      "Le ku- initial est le préfixe de lieu et de temps ; le wa- renvoie à umunsi, « le jour ». Mot à mot : « au [jour] de rang trois ».",
+      "Vous reconnaissez les nombres de la leçon précédente : kabiri, gatatu, kane, gatanu, gatandatu. Seuls lundi (mbere, « premier ») et dimanche sortent de la série.",
+      "Quand ejo tout seul reste ambigu, on précise : ejo hashize pour hier, ejo hazoza pour demain.",
+    ],
+    culture:
+      "La semaine kirundi commence le lundi et culmine le dimanche, seul jour à porter un nom plutôt qu'un rang. Le Burundi étant très majoritairement chrétien, ce jour structure la vie sociale des collines.",
+    quiz: [
+      {
+        prompt: "Comment dit-on « lundi » ?",
+        options: ["ku wa kabiri", "ku wa mbere", "ku wa mungu", "ku wa kane"],
+        answer: 1,
+        explain: "Mbere signifie « premier » : lundi ouvre la semaine.",
+      },
+      {
+        prompt: "« ku wa gatandatu » correspond à :",
+        options: ["jeudi", "vendredi", "samedi", "dimanche"],
+        answer: 2,
+        explain: "Gatandatu, c'est six : le sixième jour.",
+      },
+      {
+        prompt: "Quel jour ne suit pas la série des nombres ?",
+        options: ["Mercredi", "Vendredi", "Dimanche", "Mardi"],
+        answer: 2,
+        explain: "Ku wa mungu, « le jour de Dieu », est le seul nommé.",
+      },
+      {
+        prompt: "Que veut dire « ejo hashize » ?",
+        options: ["Demain", "Hier", "Aujourd'hui", "La semaine prochaine"],
+        answer: 1,
+      },
+      {
+        prompt: "Dans « ku wa gatatu », que reprend le wa- ?",
+        options: ["Le lieu", "La personne", "Le mot umunsi (le jour)", "La négation"],
+        answer: 2,
+      },
+      {
+        prompt: "Vous reviendrez jeudi. Vous dites :",
+        options: [
+          "Nzogaruka ku wa kane",
+          "Nzogaruka ku wa gatanu",
+          "Uzogaruka ryari?",
+          "Ndi ku kazi",
+        ],
+        answer: 0,
       },
     ],
   },

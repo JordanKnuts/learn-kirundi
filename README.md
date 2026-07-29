@@ -64,7 +64,7 @@ npm run dev
 
 ## Contenu
 
-**Sept leçons**, chacune avec vocabulaire (prononciation approchée incluse),
+**Huit leçons**, chacune avec vocabulaire (prononciation approchée incluse),
 dialogue en situation, points à retenir, note culturelle et quiz :
 
 1. `amahoro` — Saluer
@@ -74,13 +74,14 @@ dialogue en situation, points à retenir, note culturelle et quiz :
 5. `ku-isoko` — Au marché
 6. `uyu-munsi` — Le quotidien
 7. `amabara` — Les couleurs
+8. `iminsi` — Les jours de la semaine
 
-**Dix sections de grammaire** (`/grammaire`, accessible sans compte) :
+**Onze sections de grammaire** (`/grammaire`, accessible sans compte) :
 prononciation, classes nominales, singulier/pluriel, pronoms et préfixes
 verbaux, conjugaison, négation, questions, ordre des mots et copule *ni*,
-expression du lieu, verbes essentiels.
+expression du lieu, accord des numéraux, verbes essentiels.
 
-**Lexique** de plus de 120 entrées, recherche bidirectionnelle et filtres par
+**Lexique** de plus de 180 entrées, recherche bidirectionnelle et filtres par
 catégorie.
 
 ## Structure
@@ -112,10 +113,27 @@ Tout le contenu pédagogique tient dans trois fichiers, sans base de données :
 Ajouter une leçon revient à ajouter un objet dans le tableau `lessons` : les
 pages, le quiz et la progression s'y adaptent automatiquement.
 
-## Provenance et fiabilité du contenu
+## Sources
 
-Le contenu reprend un cours HTML antérieur, réorganisé et corrigé. Les
-corrections apportées :
+Le contenu a été vérifié et complété à partir de deux sources documentaires :
+
+- **Kirundi Basic Course**, Foreign Service Institute, Earl W. Stevick (dir.),
+  US Department of State — 589 pages, analyse fondée sur l'*Essai de grammaire
+  rundi* d'A. E. Meeussen. Source des tableaux de classes nominales, des
+  préfixes sujet et objet, des termes de parenté, des jours de la semaine et de
+  l'accord des numéraux.
+- **Dusome, igitabu c'umwaka wa mbere**, Bujumbura, 1992 — manuel de lecture de
+  première année burundais. Source de l'orthographe officielle retenue ici, de
+  l'alphabet à 23 lettres et d'une grande part du vocabulaire concret.
+
+Les deux sources divergent sur un point de forme : le FSI note la longueur des
+voyelles (*gataanu*) et les tons, le manuel scolaire ne le fait pas. C'est
+l'orthographe burundaise courante qui a été retenue, celle que le lecteur
+rencontrera au Burundi.
+
+## Corrections apportées
+
+Le contenu reprenait au départ un cours HTML antérieur. Les corrections :
 
 | Forme d'origine | Retenue ici | Raison |
 |---|---|---|
@@ -128,8 +146,9 @@ corrections apportées :
 | `igitoki / ibitoki` | `igitoke / ibitoke` | Orthographe kirundi |
 | `Turabonaye ejo` | `Tuzobonana ejo` | Futur en *-zo-* |
 
-**Réserve importante.** Ces corrections relèvent de mon meilleur jugement, pas
-d'une validation par un locuteur natif. Par ailleurs le kirundi est une langue à
+**Réserve importante.** Les corrections vérifiées contre le FSI ou Dusome sont
+solides ; les autres relèvent d'un jugement raisonné, non d'une validation par un
+locuteur natif. Par ailleurs le kirundi est une langue à
 tons, et les tons ne sont notés nulle part ici : deux mots écrits à l'identique
 peuvent se distinguer uniquement par la hauteur de la voix. Certaines formes
 varient aussi selon les régions (`indwi` / `karindwi` pour « sept »). Faites

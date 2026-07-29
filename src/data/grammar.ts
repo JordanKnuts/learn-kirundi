@@ -32,7 +32,15 @@ export const grammar: Section[] = [
       },
       {
         type: "rule",
+        text: "L'alphabet kirundi compte 23 lettres : a b c d e f g h i j k m n o p r s t u v w y z. Il n'y a ni L, ni Q, ni X — le r couvre à lui seul ce que le français répartit entre r et l.",
+      },
+      {
+        type: "rule",
         text: "Une voyelle doublée est une voyelle longue, et cette longueur peut distinguer deux mots.",
+      },
+      {
+        type: "note",
+        text: "Les manuels linguistiques comme le cours du Foreign Service Institute notent la longueur des voyelles en les doublant (gataanu, umunaani) et marquent les tons par des accents. L'orthographe burundaise courante, celle des manuels scolaires, ne fait ni l'un ni l'autre : c'est celle qui est employée ici.",
       },
       {
         type: "note",
@@ -63,6 +71,35 @@ export const grammar: Section[] = [
           ["Infinitifs", "ku- / kw- / gu-", "—", "kuvuga (parler)"],
         ],
       },
+      {
+        type: "p",
+        text: "Chaque classe porte un numéro, convention partagée par toutes les langues bantoues. À chaque numéro correspond un préfixe sujet, qui s'attache au verbe, et un préfixe objet, qui s'insère à l'intérieur du verbe.",
+      },
+      {
+        type: "table",
+        head: ["Classe", "Préfixe sujet", "Préfixe objet", "Contenu typique"],
+        rows: [
+          ["1", "a-", "-mu-", "une personne (umuntu)"],
+          ["2", "ba-", "-ba-", "des personnes (abantu)"],
+          ["3", "u-", "-wu-", "umuduga, umuti"],
+          ["4", "i-", "-yi-", "pluriel de 3 (imiduga)"],
+          ["5", "ri-", "-ri-", "ijambo, iryinyo"],
+          ["6", "ya-", "-ya-", "amazi, amata, amagi"],
+          ["7", "ki-", "-ki-", "ikintu, igitabo"],
+          ["8", "bi-", "-bi-", "ibintu, ibitabo"],
+          ["9", "i-", "-yi-", "inzu, inyama"],
+          ["10", "zi-", "-zi-", "pluriel de 9 (impuzu)"],
+          ["11", "ru-", "-ru-", "urugo, ururimi"],
+          ["12", "ka-", "-ka-", "diminutif (akana)"],
+          ["13", "tu-", "-tu-", "pluriel de 12 (utwana)"],
+          ["14", "bu-", "-bu-", "abstraits (ubuki, ubururu)"],
+          ["15", "ku-", "-ku-", "infinitifs (kuvuga)"],
+          ["16", "ha-", "-ha-", "lieu précis"],
+          ["18", "mu-", "—", "lieu : à l'intérieur"],
+        ],
+      },
+      { type: "example", ki: "Baguriisha ibitabo.", fr: "Ils vendent des livres." },
+      { type: "example", ki: "Barabiguriisha.", fr: "Ils les vendent.", note: "Classe 8 : le -bi- reprend ibitabo à l'intérieur du verbe." },
       {
         type: "note",
         text: "Inutile de mémoriser ce tableau au départ. Retenez seulement qu'il n'y a pas de « le / la » fixe, et que le début du mot porte l'information que le français met à la fin.",
@@ -152,6 +189,12 @@ export const grammar: Section[] = [
       },
       { type: "example", ki: "Tuzobonana ejo.", fr: "Nous nous verrons demain.", note: "tu- (nous) + -zo- (futur)." },
       {
+        type: "rule",
+        text: "Pour dire « être en train de », on emploie une tournure en deux temps : sujet + -riko, puis le verbe conjugué au présent.",
+      },
+      { type: "example", ki: "Mama ariko aratonora igitoke.", fr: "Maman est en train d'éplucher la banane.", note: "a-riko a-ra-tonora : le sujet est repris deux fois." },
+      { type: "example", ki: "Abana bariko barakina umupira.", fr: "Les enfants sont en train de jouer au ballon.", note: "Au pluriel, ba- des deux côtés." },
+      {
         type: "note",
         text: "Les formes varient selon la première lettre du radical (n- devient m-, ku- devient gu-). Ces adaptations s'apprennent surtout à l'oreille.",
       },
@@ -240,6 +283,33 @@ export const grammar: Section[] = [
       { type: "example", ki: "Ndi mu nzu.", fr: "Je suis à la maison." },
       { type: "example", ki: "Ngiye ku kazi.", fr: "Je vais au travail." },
       { type: "example", ki: "Ntuye i Bujumbura.", fr: "J'habite à Bujumbura." },
+    ],
+  },
+  {
+    id: "nombres",
+    title: "Compter et accorder les nombres",
+    lead: "Compter à voix haute et compter des choses ne se disent pas de la même façon : le numéral s'accorde avec ce qu'il dénombre.",
+    blocks: [
+      {
+        type: "rule",
+        text: "La série qu'on récite — rimwe, kabiri, gatatu, kane, gatanu — sert à énumérer dans le vide. Dès qu'un nom est compté, le numéral reprend le préfixe de la classe de ce nom.",
+      },
+      {
+        type: "table",
+        head: ["Nom compté", "Sa classe", "« trois »"],
+        rows: [
+          ["abana (enfants)", "2 : aba-", "abana batatu"],
+          ["ibitabo (livres)", "8 : ibi-", "ibitabo bitatu"],
+          ["imyaka (années)", "4 : imi-", "imyaka itatu"],
+          ["inzu (maisons)", "10", "inzu zitatu"],
+        ],
+      },
+      {
+        type: "rule",
+        text: "Au-delà de dix, on additionne avec na : icumi na… Les dizaines se construisent avec mirongo, « dizaines » : mirongo ibiri, vingt.",
+      },
+      { type: "example", ki: "Ufise abana bangahe?", fr: "Combien d'enfants as-tu ?", note: "-ngahe s'accorde lui aussi : ba-ngahe." },
+      { type: "example", ki: "Mfise abana batatu.", fr: "J'ai trois enfants." },
     ],
   },
   {
